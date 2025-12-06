@@ -1,0 +1,52 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": ["ticker", "timestamp", "close"],
+    "properties": {
+      "ticker": {
+        "bsonType": "string",
+        "description": "Symbole de l'action (ex: TSLA)"
+      },
+      "timestamp": {
+        "bsonType": "string",
+        "description": "Timestamp ISO format"
+      },
+      "market_timestamp": {
+        "bsonType": "string",
+        "description": "Timestamp du marché"
+      },
+      "open": {
+        "bsonType": "double",
+        "description": "Prix d'ouverture"
+      },
+      "high": {
+        "bsonType": "double",
+        "description": "Prix le plus haut"
+      },
+      "low": {
+        "bsonType": "double",
+        "description": "Prix le plus bas"
+      },
+      "close": {
+        "bsonType": "double",
+        "description": "Prix de clôture"
+      },
+      "volume": {
+        "bsonType": "long",
+        "description": "Volume de transactions"
+      },
+      "change": {
+        "bsonType": "double",
+        "description": "Variation du prix"
+      },
+      "change_percent": {
+        "bsonType": "double",
+        "description": "Variation en pourcentage"
+      },
+      "is_historical": {
+        "bsonType": "bool",
+        "description": "Indique si donnée historique"
+      }
+    }
+  }
+}

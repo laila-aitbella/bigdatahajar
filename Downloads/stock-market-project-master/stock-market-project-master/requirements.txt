@@ -1,0 +1,10 @@
+feedparser==6.0.12
+kafka-python==2.0.2
+pyspark==3.5.0
+pymongo==4.6.1
+pandas==2.1.4
+numpy==1.26.3
+python-dotenv==1.0.0
+requests==2.31.0
+textblob==0.17.1
+vaderSentiment==3.3.2
